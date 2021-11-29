@@ -1,4 +1,4 @@
-Hey you! Yes, you! So you are using the CA2 framework and heard that 1.0.3 changed something about the Zeus system, and now you are asking: What changed for me?
+Hey you! Yes, you! So you are using the CA2 framework and heard that 1.3.0 changed something about the Zeus system, and now you are asking: What changed for me?
 
 **In short:** Nothing! You can Zeus as before, and it behaves the same way!
 
