@@ -1,5 +1,6 @@
 Hi, I'm not up for a well written doc today, so, here's how you release a build.
 
+0. DID YOU FUCKING UPDATE `version.hpp` YOU FUCKING PIECE OF SHIT!?
 1. Create the desired tag, ie `v1.4.2`
 2. Create a `develop` -> `release` PR, ideally called `[Release] Stage [Version]` ie `[Release] Stage 1.4.0` -- [See here for an example.](https://github.com/CombinedArmsGaming/CAFE3/pull/85)
 3. Merge it. This will kick off the draft release GitHub Action, which will create a draft release, and attach the release artifacts to it.
