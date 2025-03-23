@@ -72,6 +72,8 @@ Equipment:
 - 4 Epinephrine Injectors
 - 2 Adenosine Injectors
 
+## WIP BELOW THIS LINE
+
 ## Role-Specific Recommendations
 ### Infantry
 #### Rifleman
